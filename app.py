@@ -63,4 +63,4 @@ if st.button("Predict churn risk"):
         st.success(f"Lower churn risk: {probability:.0%}")
 
     st.caption("This is a model estimate, not a guarantee.")
-
+    st.caption("Built with Python, Scikit-learn and Streamlit")
